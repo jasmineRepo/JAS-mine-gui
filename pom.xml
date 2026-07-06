@@ -13,7 +13,7 @@
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-compiler-plugin</artifactId>
         <version>3.10.1</version>
-        <configuration> <!-- Compile java 8 compatible bytecode -->
+        <configuration>
           <source>17</source>
           <target>17</target>
         </configuration>
@@ -42,7 +42,6 @@
         <executions>
           <execution>
           <id>make-assembly</id>
-                                        <!-- bind to the packaging phase -->
           <phase>package</phase> 
           <goals>
             <goal>single</goal>
@@ -83,10 +82,6 @@
       <artifactId>ilf-gpl</artifactId>
       <version>1.6.1</version>
     </dependency>
-    <!-- dependency> <groupId>org.formbuilder</groupId> <artifactId>formbuilder-main</artifactId> 
-      <version>1.1</version> </dependency> <groupId>cglib</groupId> <artifactId>cglib</artifactId> 
-      <version>2.2.2</version> </dependency> <dependency> <groupId>cglib</groupId> 
-      <artifactId>cglib-asm</artifactId> <version>1.0</version> </dependency -->
     <dependency>
       <groupId>org.metawidget.modules</groupId>
       <artifactId>metawidget-all</artifactId>
@@ -117,15 +112,11 @@
       <artifactId>commons-math</artifactId>
       <version>2.2</version>
     </dependency>
-
-    <!-- dependency> <groupId>net.sf.jchart2d</groupId> <artifactId>jchart2d</artifactId> 
-      <version>3.3.2</version> </dependency -->
     <dependency>
       <groupId>commons-io</groupId>
       <artifactId>commons-io</artifactId>
       <version>2.14.0</version>
     </dependency>
-    <!-- https://mvnrepository.com/artifact/org.jdesktop/beansbinding -->
     <dependency>
       <groupId>org.jdesktop</groupId>
       <artifactId>beansbinding</artifactId>
