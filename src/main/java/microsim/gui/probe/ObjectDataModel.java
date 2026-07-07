@@ -3,7 +3,8 @@ package microsim.gui.probe;
 import javax.swing.*;
 import javax.swing.table.*;
 
-import org.apache.log4j.Logger;
+import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.Logger;
 
 import java.util.Collection;
 import java.util.Iterator;
@@ -48,7 +49,7 @@ import java.lang.reflect.*;
  */
 public class ObjectDataModel extends AbstractTableModel {
 
-    private static final Logger log = Logger.getLogger(ObjectDataModel.class);
+    private static final Logger log = LogManager.getLogger(ObjectDataModel.class);
 
     /**
      * Comment for <code>serialVersionUID</code>

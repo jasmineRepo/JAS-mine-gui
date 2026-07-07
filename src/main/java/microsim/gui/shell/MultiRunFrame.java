@@ -16,7 +16,8 @@ import microsim.engine.MultiRunListener;
 import microsim.engine.SimulationEngine;
 import microsim.event.SystemEventType;
 
-import org.apache.log4j.Logger;
+import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.Logger;
 import org.jfree.ui.tabbedui.VerticalLayout;
 
 /**
@@ -41,7 +42,7 @@ import org.jfree.ui.tabbedui.VerticalLayout;
 
 public class MultiRunFrame extends JFrame implements MultiRunListener, EngineListener {
 
-    private static Logger log = Logger.getLogger(MultiRunFrame.class);
+    private static Logger log = LogManager.getLogger(MultiRunFrame.class);
 
     /**
      * Comment for <code>serialVersionUID</code>
