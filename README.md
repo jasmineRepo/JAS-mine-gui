@@ -1,3 +1,9 @@
+> [!IMPORTANT]
+> The code contained in this repository is included in
+> [`JAS-mine-core`](https://github.com/jasmineRepo/JAS-mine-core)
+> since [version 5.0.0](https://github.com/jasmineRepo/JAS-mine-core/releases/tag/5.0.0).
+> Please refer to that project instead.
+
 # JAS-mine-gui
 JAS-mine is a Java platform that aims at providing a unique simulation tool for discrete-event simulations, including agent-based and microsimulation models. 
 With the aim to develop large-scale, data-driven models, the main architectural choice of JAS-mine is to use whenever possible standard, open-source tools already available in the software development community.
