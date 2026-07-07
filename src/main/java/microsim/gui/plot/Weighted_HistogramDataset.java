@@ -43,14 +43,14 @@ import java.util.ArrayList;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
-import org.jfree.chart.util.ParamChecks;
+import java.util.Objects;
 
+import org.jfree.chart.util.Args;
+import org.jfree.chart.util.PublicCloneable;
 import org.jfree.data.general.DatasetChangeEvent;
 import org.jfree.data.statistics.HistogramType;
 import org.jfree.data.xy.AbstractIntervalXYDataset;
 import org.jfree.data.xy.IntervalXYDataset;
-import org.jfree.util.ObjectUtilities;
-import org.jfree.util.PublicCloneable;
 
 /**
  * A weighted dataset that can be used for creating weighted histograms.
@@ -99,7 +99,7 @@ public class Weighted_HistogramDataset extends AbstractIntervalXYDataset
      * @param type the type (<code>null</code> not permitted).
      */
     public void setType(HistogramType type) {
-        ParamChecks.nullNotPermitted(type, "type");
+        Args.nullNotPermitted(type, "type");
         this.type = type;
         fireDatasetChanged();
     }
@@ -140,9 +140,9 @@ public class Weighted_HistogramDataset extends AbstractIntervalXYDataset
     public void addSeries(Comparable key, double[] values, double[] weightings, int bins,
             double minimum, double maximum) {
 
-        ParamChecks.nullNotPermitted(key, "key");
-        ParamChecks.nullNotPermitted(values, "values");
-        ParamChecks.nullNotPermitted(weightings, "weightings");
+        Args.nullNotPermitted(key, "key");
+        Args.nullNotPermitted(values, "values");
+        Args.nullNotPermitted(weightings, "weightings");
         if (bins < 1) {
             throw new IllegalArgumentException(
                     "The 'bins' value must be at least 1.");
@@ -474,10 +474,10 @@ public class Weighted_HistogramDataset extends AbstractIntervalXYDataset
             return false;
         }
         Weighted_HistogramDataset that = (Weighted_HistogramDataset) obj;
-        if (!ObjectUtilities.equal(this.type, that.type)) {
+        if (!Objects.equals(this.type, that.type)) {
             return false;
         }
-        if (!ObjectUtilities.equal(this.list, that.list)) {
+        if (!Objects.equals(this.list, that.list)) {
             return false;
         }
         return true;
