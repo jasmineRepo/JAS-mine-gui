@@ -22,7 +22,7 @@ import org.jfree.chart.plot.CategoryPlot;
 import org.jfree.chart.plot.PlotOrientation;
 import org.jfree.chart.renderer.category.StackedBarRenderer;
 import org.jfree.chart.renderer.category.StandardBarPainter;
-import org.jfree.data.general.DatasetUtilities;
+import org.jfree.data.general.DatasetUtils;
 
 /**
  * A PyramidPlotter is able to display a pyramid using two weighted
@@ -355,7 +355,7 @@ public class Weighted_PyramidPlotter extends JInternalFrame implements EventList
                 title, // chart title
                 this.xaxis, // x axis label
                 this.yaxis, // y axis label
-                DatasetUtilities.createCategoryDataset(this.catNames, new String[] { "" },
+                DatasetUtils.createCategoryDataset(this.catNames, new String[] { "" },
                         new double[][] { { 0 }, { 0 } }),
                 PlotOrientation.HORIZONTAL,
                 true, // include legend
@@ -427,7 +427,7 @@ public class Weighted_PyramidPlotter extends JInternalFrame implements EventList
                 this.title, // chart title
                 this.xaxis, // x axis label
                 this.yaxis, // y axis label
-                DatasetUtilities.createCategoryDataset(
+                DatasetUtils.createCategoryDataset(
                         dataset.getSeriesKeys(),
                         groupNames,
                         dataset.getDataArray()), // data

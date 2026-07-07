@@ -4,10 +4,11 @@ import java.awt.Color;
 import java.awt.Graphics;
 import java.lang.reflect.Field;
 
+import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.Logger;
+
 import microsim.gui.colormap.ColorMap;
 import microsim.space.MultiObjectSpace;
-
-import org.apache.log4j.Logger;
 
 /**
  * It is able to draw objects contained by a MultiObjGrid on a
@@ -48,7 +49,7 @@ import org.apache.log4j.Logger;
  */
 public class LayerMultiObjectGridDrawer implements ILayerDrawer {
 
-    private static final Logger log = Logger.getLogger(LayerMultiObjectGridDrawer.class);
+    private static final Logger log = LogManager.getLogger(LayerMultiObjectGridDrawer.class);
 
     MultiObjectSpace space;
     Color c;

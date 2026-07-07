@@ -48,12 +48,12 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
-import org.jfree.chart.util.ParamChecks;
 import org.jfree.data.general.AbstractSeriesDataset;
 import org.jfree.data.general.DatasetChangeListener;
 import org.jfree.data.general.DatasetGroup;
+import org.jfree.chart.util.Args;
+import org.jfree.chart.util.PublicCloneable;
 import org.jfree.data.category.CategoryDataset;
-import org.jfree.util.PublicCloneable;
 
 import microsim.gui.plot.Weighted_PyramidPlotter.GroupName;
 
@@ -85,9 +85,9 @@ public class Weighted_PyramidDataset extends AbstractSeriesDataset
      *                      not permitted).
      */
     public Weighted_PyramidDataset(GroupName[] groupNames, double[][] groupRanges, double scalingFactor) {
-        ParamChecks.nullNotPermitted(groupNames, "groupNames");
-        ParamChecks.nullNotPermitted(groupRanges, "groupRanges");
-        ParamChecks.nullNotPermitted(scalingFactor, "scalingFactor");
+        Args.nullNotPermitted(groupNames, "groupNames");
+        Args.nullNotPermitted(groupRanges, "groupRanges");
+        Args.nullNotPermitted(scalingFactor, "scalingFactor");
         this.dataMap = new HashMap<String, Map<GroupName, Double>>();
         this.groupNames = groupNames;
         this.groupRanges = groupRanges;
@@ -105,9 +105,9 @@ public class Weighted_PyramidDataset extends AbstractSeriesDataset
      *                   (<code>null</code> not permitted).
      */
     public void addSeries(String[] keys, double[][] values, double[][] weightings) {
-        ParamChecks.nullNotPermitted(keys, "key");
-        ParamChecks.nullNotPermitted(values, "values");
-        ParamChecks.nullNotPermitted(weightings, "weightings");
+        Args.nullNotPermitted(keys, "key");
+        Args.nullNotPermitted(values, "values");
+        Args.nullNotPermitted(weightings, "weightings");
         if (values.length != 2 || weightings.length != 2) {
             throw new IllegalArgumentException(
                     "You must provide a pair of series!");

@@ -2,9 +2,11 @@ package microsim.gui.probe;
 
 import javax.swing.ListModel;
 import javax.swing.event.ListDataListener;
-import javax.swing.JOptionPane;
 
-import org.apache.log4j.Logger;
+import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.Logger;
+
+import javax.swing.JOptionPane;
 
 import java.util.List;
 import java.util.ArrayList;
@@ -48,7 +50,7 @@ import java.lang.reflect.*;
  */
 public class MethodsDataModel implements ListModel {
 
-    private static final Logger log = Logger.getLogger(MethodsDataModel.class);
+    private static final Logger log = LogManager.getLogger(MethodsDataModel.class);
 
     private List<Method> methods;
     private Object targetObj;

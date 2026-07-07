@@ -3,14 +3,15 @@ package microsim.gui.space;
 import java.awt.Color;
 import java.awt.Graphics;
 
+import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.Logger;
+
 import microsim.gui.colormap.ColorMap;
 import microsim.gui.probe.ProbeFrame;
 import microsim.reflection.ReflectionUtils;
 import microsim.space.ObjectSpace;
 import microsim.statistics.reflectors.DoubleInvoker;
 import microsim.statistics.reflectors.IntegerInvoker;
-
-import org.apache.log4j.Logger;
 
 /**
  * It is able to draw objects contained by an ObjGrid on a
@@ -48,8 +49,7 @@ import org.apache.log4j.Logger;
  */
 public class LayerObjectGridDrawer implements ILayerDrawer {
 
-    private static final Logger log = Logger
-            .getLogger(LayerObjectGridDrawer.class);
+    private static final Logger log = LogManager.getLogger(LayerObjectGridDrawer.class);
 
     ObjectSpace space;
     Color c;
