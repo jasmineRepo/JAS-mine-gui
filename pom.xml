@@ -50,11 +50,6 @@
       <version>1.19</version>
     </dependency>
     <dependency>
-      <groupId>net.sf.squirrel-sql.thirdparty-non-maven</groupId>
-      <artifactId>ilf-gpl</artifactId>
-      <version>1.6.1</version>
-    </dependency>
-    <dependency>
       <groupId>org.metawidget.modules</groupId>
       <artifactId>metawidget-all</artifactId>
       <version>4.2</version>
